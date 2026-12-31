@@ -1,0 +1,18 @@
+:root { --ink:#172554; --paper:#f4f7fb; --card:#fff; --main:#0f766e; --branch:#d97706; --line:#d5deec; }
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; }
+header { background: var(--ink); color: #fff; padding: 3rem max(1.25rem, calc(50% - 26rem)); }
+h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); line-height: 1.2; }
+h2 { margin-bottom: 1rem; }
+main { max-width: 52rem; margin: auto; padding: 2rem 1.25rem; }
+section { margin-bottom: 2.5rem; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { padding: .75rem; text-align: left; border-bottom: 1px solid var(--line); }
+meter { width: 6rem; }
+.graph { list-style: none; padding: 0; }
+.graph li { position: relative; padding: .6rem 0 .6rem 4.5rem; }
+.graph li::before { content: ""; position: absolute; left: 10px; top: 0; bottom: 0; width: 4px; background: var(--main); }
+.graph li::after { content: ""; position: absolute; left: 4px; top: 1rem; width: 16px; height: 16px; border-radius: 50%; background: var(--main); }
+.graph .branch::after { left: 36px; background: var(--branch); }
+code { display: inline-block; margin-right: .5rem; padding: .1rem .4rem; background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+#2563eb
